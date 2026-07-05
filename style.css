@@ -32,3 +32,142 @@
     font-weight: 700;
     line-height: 120%;
 }
+
+.blockquote{
+    width: 856px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 32px;
+    margin-top: 64px;
+    background-color: #F5FEE7;
+}
+.blockquote h4{
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 120%;
+    margin-bottom: 12px;
+    color: #57A203;
+}
+.blockquote p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 170%;
+    color: #212529;
+}
+
+.main-img{
+    width:1076px;
+    height:717px;
+    margin: 0 auto;
+    margin-top: 48px;
+}
+.main-img img{
+    width: 100%;
+    height: 100%;
+}
+
+.container{
+    width: 856px;
+    margin: 0 auto;
+    margin-top: 24px;
+}
+
+h3{
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 120%;
+    margin-bottom: 24px;
+}
+h4{
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 120%;
+    margin-bottom: 16px;
+    color: #57A203;
+}
+p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 150%;
+    color: #212529;
+    margin-bottom: 16px;
+}
+hr{
+    margin: 40px 0;
+    border: none;
+    border-bottom: #DEE2E6 1px solid;
+}
+
+/* 品牌簡介 */
+.brand-intro{
+    margin-bottom: 48px;
+}
+
+/* 品牌歷程 */
+.brand-history{
+    margin-top: 48px;
+    margin-bottom: 48px;
+}
+.brand-history ol {
+  list-style: none;
+  padding-left: 0;
+}
+.brand-history li{
+    margin-bottom: 12px;
+}
+.brand-history li::before {
+  content: "•";
+  font-size: 16px;
+  margin-right: 8px;
+  color: #212529;
+}
+
+/* 品牌理念 */
+.brand-concept{
+    margin-top: 48px;
+    margin-bottom: 48px;
+}
+.brand-concept ul {
+  list-style: none;
+  padding-left: 0;
+}
+.brand-concept li{
+    border-left: 3px solid #DEE2E6;
+  padding-left: 12px;
+  margin-bottom: 12px;
+}
+
+/* 品牌故事 */
+.brand-story{
+    margin-top: 48px;
+    margin-bottom: 48px;
+}
+.brand-story ul {
+  list-style: none;
+  padding-left: 0;
+}
+.brand-story li{
+    margin-bottom: 12px;
+}
+.brand-story a{
+    color: #57A203;
+    text-decoration: underline;
+}
+
+.footer{
+    width: 100%;
+    height: 174px;
+    background-color: #F8F9FA;
+    position: relative;
+}
+.footer p{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 150%;
+    color: #6C757D;
+    text-align: center;
+}
